@@ -1,28 +1,28 @@
 # Translate4you
 
-Plugin de [Vencord](https://vencord.dev) que traduce conversaciones enteras de Discord. Detecta el idioma de cada chat: si es el tuyo no toca nada; si es otro, ves los mensajes traducidos dentro del propio chat y lo que envías, editas o reenvías sale en el idioma del chat.
+A [Vencord](https://vencord.dev) plugin that translates whole Discord conversations. It detects the language of each chat: if it's yours, nothing changes; if it's another one, messages are shown translated right in the chat, and what you send, edit or forward goes out in the chat's language.
 
-Versión para móvil (Aliucord): [Translate4you Mobile](https://github.com/sneal4you/Translate4you-Mobile).
+Mobile version (Aliucord): [Translate4you Mobile](https://github.com/sneal4you/Translate4you-Mobile).
 
-## Qué hace
+## Features
 
-- **Detecta el idioma de cada chat** por la mayoría de sus mensajes, sin dejarse engañar por risas, abreviaturas o un texto pegado.
-- **Botón en la barra del chat** con su idioma (`EN`, `OFF`, `?`): haz clic para activar o desactivar la traducción en ese chat.
-- **Etiqueta junto a cada mensaje traducido**, como `(en → es)`: haz clic para ver el original o la traducción. También están *Traducir* y *Ver original* en el menú del mensaje. Tus mensajes enviados se ven con lo que escribiste.
-- **Lo que envías, editas o comentas al reenviar sale traducido** al idioma del chat. Si la traducción falla, no se envía.
-- **Se respetan el formato, las menciones, los emojis, los enlaces, las marcas de tiempo y el código.**
-- Usa Google Translate, sin clave.
+- **Detects each chat's language** from most of its messages, without being fooled by laughter, abbreviations or a pasted text.
+- **A button in the chat bar** shows the chat's language (`EN`, `OFF`, `?`): click it to turn translation on or off for that chat.
+- **A tag next to each translated message**, like `(en → es)`: click it to switch between the original and the translation. *Traducir* and *Ver original* are also in the message menu. Your own sent messages show exactly what you typed.
+- **What you send, edit or add when forwarding goes out translated** into the chat's language. If the translation fails, nothing is sent.
+- **Formatting, mentions, emojis, links, timestamps and code are kept.**
+- Uses Google Translate, no key needed.
 
-En los ajustes del plugin eliges *Mi idioma* (`es` por defecto) y el *Idioma por defecto* (`en`) al que enviar en un chat cuyo idioma aún no se conoce.
+In the plugin settings you choose *Mi idioma* (your language, `es` by default) and *Idioma por defecto* (`en`), the language to send in when a chat's language isn't known yet. The plugin's interface is in Spanish.
 
-## Instalar
+## Install
 
-Es un plugin de usuario: hace falta Vencord compilado desde su código ([guía oficial](https://docs.vencord.dev/installing/custom-plugins/)).
+It's a user plugin, so you need Vencord built from source ([official guide](https://docs.vencord.dev/installing/custom-plugins/)).
 
-1. En la carpeta de Vencord: `git clone https://github.com/sneal4you/Translate4you src/userplugins/translate4you`
-2. `pnpm build` y, si aún no lo tenías, `pnpm inject`.
-3. Reinicia Discord y activa Translate4you en Ajustes → Vencord → Plugins.
+1. In your Vencord folder: `git clone https://github.com/sneal4you/Translate4you src/userplugins/translate4you`
+2. `pnpm build`, and `pnpm inject` if you haven't yet.
+3. Restart Discord and enable Translate4you in Settings → Vencord → Plugins.
 
-## Créditos
+## Credits
 
-Autor: Sneal4you. Licencia GPL-3.0-or-later, la misma que Vencord.
+Author: Sneal4you. Licensed under GPL-3.0-or-later, the same as Vencord.
