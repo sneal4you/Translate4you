@@ -1,0 +1,28 @@
+.vc-translate4you-tag {
+    margin-left: 0.35em;
+    font-size: 0.75rem;
+    color: var(--text-muted);
+    cursor: pointer;
+    user-select: none;
+    white-space: nowrap;
+}
+
+.vc-translate4you-tag:hover {
+    color: var(--text-link);
+    text-decoration: underline;
+}
+
+.vc-translate4you-button {
+    display: flex;
+    align-items: center;
+    gap: 2px;
+}
+
+.vc-translate4you-badge {
+    font-size: 10px;
+    font-weight: 700;
+}
+
+.vc-translate4you-active {
+    color: var(--green-360, #23a55a);
+}
